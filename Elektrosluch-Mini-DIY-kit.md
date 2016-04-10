@@ -14,6 +14,8 @@ Please do not attempt the construction of the project if you do not fully unders
 If you never soldered before, we highly recommend watching these videos before you start with the kit.
 [youtu.be/J5Sb21qbpEQ](youtu.be/J5Sb21qbpEQ) & [youtu.be/fYz5nIHH0iY](youtu.be/fYz5nIHH0iY)
 
+***
+
 ### Required tools
 For the assembly of the Elektrosluch Mini DIY kit you will need:
 * soldering iron (at least 20 W or better)
