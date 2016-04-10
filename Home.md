@@ -26,6 +26,22 @@ For the assembly of the Elektrosluch Mini DIY kit you will need:
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0000.jpg) 
 
-1. It is best to start soldering with the parts with lowest height and continue towards biggest ones. That is why our tutorial starts with resistors. Solder them all in their places, accordingly to marks on the circuit board.
+2. It is best to start soldering with the parts with lowest height and continue towards biggest ones. That is why our tutorial starts with resistors. Solder them all in their places, accordingly to marks on the circuit board.
 
-  ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0001.jpg)  
+  ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0001.jpg)
+
+3. Continue with the socket for the integrated circuit. Note its orientation, marked by the little U cut-out. This cut-out should be pointed to the top. Using socket is a good practice when dealing with chips - it allows you to swap the chip for another one for altering the performance of the circuit, and protects the chip from damage during the soldering stage.
+
+  ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0002.jpg)
+
+4. Next in the line is a jack connector.
+
+  ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0003.jpg)
+
+5. And yellow, ceramic capacitors with marking 470 (47 pF). These will help to protect the circuit from very high frequencies beyond audible range and oscillations.
+
+  ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0004.jpg)
+
+6. Now you can solder in the 4 pink polypropylene capacitors. These will limit the low frequency pick-up. If you decided that you would like to have bit more bass, you can replace these with higher values (for example 10 μF instead of 2.2 μF).
+
+  ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0005.jpg)
