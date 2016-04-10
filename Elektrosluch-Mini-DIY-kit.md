@@ -1,11 +1,10 @@
 ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/elektrosluch-mini.jpg)  
 
 Welcome to the Elektrosluch Mini DIY kit wiki!
-[Print version](javascript:(function(e,a,g,h,f,c,b,d)%7Bif(!(f=e.jQuery)%7C%7Cg%3Ef.fn.jquery%7C%7Ch(f))%7Bc=a.createElement(%22script%22);c.type=%22text/javascript%22;c.src=%22http://ajax.googleapis.com/ajax/libs/jquery/%22+g+%22/jquery.min.js%22;c.onload=c.onreadystatechange=function()%7Bif(!b&&(!(d=this.readyState)%7C%7Cd==%22loaded%22%7C%7Cd==%22complete%22))%7Bh((f=e.jQuery).noConflict(1),b=1);f(c).remove()%7D%7D;a.documentElement.childNodes%5B0%5D.appendChild(c)%7D%7D)(window,document,%221.3.2%22,function($,L)%7B$('%23header,%20.pagehead,%20.breadcrumb,%20.commit,%20.meta,%20%23footer,%20%23footer-push,%20.wiki-actions,%20%23last-edit,%20.actions,%20.header,.site-footer,.repository-sidebar,.file-navigation,.gh-header-meta,.gh-header-actions,#wiki-rightbar,#wiki-footer,.commit-tease').remove();%20$('%23files,%20.file').css(%7B%22background%22:%22none%22,%20%22border%22:%22none%22%7D);%20$('link').removeAttr('media');%7D); var removeMe = document.getElementsByClassName("file-header")[0]; removeMe.parentNode.removeChild(removeMe);)
 
 ## Building your Elektrosluch Mini
 1. [Required tools](#required-tools)
-1. [Step-by-step building guide](#building-guide)
+2. [Step-by-step building guide](#building-guide)
 
 **Important notice:**
 This kit requires the skill of soldering. We are providing it “as is”. We are confident it will work, when properly constructed according to the published design. We will not be able to help you with bad soldering jobs or other errors based on insufficient standard of workmanship of the assembler.
@@ -62,7 +61,7 @@ For the assembly of the Elektrosluch Mini DIY kit you will need:
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0008.jpg)
 
-10. **Pop-in the integrated circuit chip into the socket.** It might be necessary to change the angle of its legs so they fit snuggly. You can realign them easily using pressure against the table.
+10. **Pop-in the integrated circuit chip into the socket.** Make sure you're placing it with the U shaped cutout towards to the antennae, like pictured. It might be necessary to change the angle of its legs so they fit snuggly. You can realign them easily using pressure against the table.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0009.jpg)
 
@@ -71,3 +70,9 @@ For the assembly of the Elektrosluch Mini DIY kit you will need:
 12. **Solder the battery connector in place as pictured.** You can use the provided holes to pull the wires through – this will act as a strain relief for the connection.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0010.jpg)
+
+13. (Optional) **Cover the battery with attached LOM sticker.**
+
+14. **Check one more time if all the polarities (chip, capacitors, battery connector, battery) are correct.** Reversing the polarity might irreversibly damage the circuit. Attach the battery and turn on the device with the potentiometer (it has a built-in switch!).
+
+15. **Check whether the LED lights up.** Plug-in your headphones, turn the potentiometer almost all the way up and **listen whether you can hear buzzing and humming of the electricity** around you from both channels.
