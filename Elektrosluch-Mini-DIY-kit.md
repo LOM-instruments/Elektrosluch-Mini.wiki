@@ -24,43 +24,49 @@ For the assembly of the Elektrosluch Mini DIY kit you will need:
 * screwdriver
 
 ### Building guide
-1. Examine the printed circuit board. You can see that it is covered with markings, indicating the correct placement of the components. During this tutorial, you will be mostly placing components (from the top side!) in the correct places and soldering them from the bottom of the circuit board. After each soldering stage, you can cut off the leads of the components with side cutters, so they're not in the way.
+1. **Examine the printed circuit board.** You can see that it is covered with markings, indicating the correct placement of the components. During this tutorial, you will be mostly placing components (from the top side!) in the correct places and soldering them from the bottom of the circuit board. After each soldering stage, you can cut off the leads of the components with side cutters, so they're not in the way.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0000.jpg) 
 
-2. It is best to start soldering with the parts with lowest height and continue towards biggest ones. That is why our tutorial starts with resistors. Solder them all in their places, accordingly to marks on the circuit board.
+2. It is best to **start soldering with the parts with lowest height** and continue towards biggest ones. That is why our tutorial starts with resistors. Solder them all in their places, accordingly to marks on the circuit board.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0001.jpg)
 
-3. Continue with the socket for the integrated circuit. Note its orientation, marked by the little U cut-out. This cut-out should be pointed to the top. Using socket is a good practice when dealing with chips - it allows you to swap the chip for another one for altering the performance of the circuit, and protects the chip from damage during the soldering stage.
+3. **Continue with the socket for the integrated circuit.** Note its orientation, marked by the little U cut-out. This cut-out should be pointed to the top. Using socket is a good practice when dealing with chips - it allows you to swap the chip for another one for altering the performance of the circuit, and protects the chip from damage during the soldering stage.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0002.jpg)
 
-4. Next in the line is a jack connector.
+4. Next in the line is a **jack connector**.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0003.jpg)
 
-5. And yellow, ceramic capacitors with marking 470 (47 pF). These will help to protect the circuit from very high frequencies beyond audible range and oscillations.
+5. And yellow, **ceramic capacitors** with marking 470 (47 pF). These will help to protect the circuit from very high frequencies beyond audible range and oscillations.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0004.jpg)
 
-6. Now you can solder in the 4 pink polypropylene capacitors. These will limit the low frequency pick-up. If you decided that you would like to have bit more bass, you can replace these with higher values (for example 10 μF instead of 2.2 μF).
+6. **Now you can solder in the 4 pink polypropylene capacitors.** These will limit the low frequency pick-up. If you decided that you would like to have bit more bass, you can replace these with higher values (for example 10 μF instead of 2.2 μF).
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0005.jpg)
 
-7. Solder in the two electrolytic capacitors. Beware of their polarity (- is marked on their body, + is marked on the circuit board)! Double check you are soldering them in correctly.
+7. **Solder in the two electrolytic capacitors.** Beware of their polarity (- is marked on their body, + is marked on the circuit board)! Double check you are soldering them in correctly.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0006.jpg)
 
-8. Put a knob on the potentiometer (notice the "D-shaped" shaft) and solder in the potentiometer.
-9. Use the attached double-sided sticky tape and place it on the "antennae" on top of the circuit board like pictured.
+8. **Put a knob on the potentiometer (notice the "D-shaped" shaft) and solder it in.**
+9. **Use the attached double-sided sticky tape and place it on the "antennae" on top of the circuit board like pictured.**
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0007.jpg)
 
-9. Place in the inductors, so they are held by the sticky tape as pictured.
+9. **Place in the inductors**, so they are held by the sticky tape as pictured.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0008.jpg)
 
-10. Pop-in the integrated circuit chip into the socket. It might be necessary to change the angle of its legs so they fit snuggly. You can realign them easily using pressure against the table.
+10. **Pop-in the integrated circuit chip into the socket.** It might be necessary to change the angle of its legs so they fit snuggly. You can realign them easily using pressure against the table.
+
+  ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0009.jpg)
+
+11. **Solder in the LED.** Use the provided heat-shrink tubing to cover the LED legs. **The longer leg goes to the right hole.**
+
+12. **Solder the battery connector in place as pictured.** You can use the provided holes to pull the wires through – this will act as a strain relief for the connection.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0009.jpg)
