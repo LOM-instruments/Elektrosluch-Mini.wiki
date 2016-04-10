@@ -22,3 +22,10 @@ For the assembly of the Elektrosluch Mini DIY kit you will need:
 * screwdriver
 
 ### Building guide
+1. Examine the printed circuit board. You can see that it is covered with markings, indicating the correct placement of the components. During this tutorial, you will be mostly placing components (from the top side!) in the correct places and soldering them from the bottom of the circuit board. After each soldering stage, you can cut off the leads of the components with side cutters, so they're not in the way.
+
+![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0000.jpg) 
+
+2. It is best to start soldering with the parts with lowest height and continue towards biggest ones. That is why our tutorial starts with resistors. Solder them all in their places, accordingly to marks on the circuit board.
+
+![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0001.jpg)  
