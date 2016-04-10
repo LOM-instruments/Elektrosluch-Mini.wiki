@@ -45,3 +45,20 @@ For the assembly of the Elektrosluch Mini DIY kit you will need:
 6. Now you can solder in the 4 pink polypropylene capacitors. These will limit the low frequency pick-up. If you decided that you would like to have bit more bass, you can replace these with higher values (for example 10 μF instead of 2.2 μF).
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0005.jpg)
+
+7. Solder in the two electrolytic capacitors. Beware of their polarity (- is marked on their body, + is marked on the circuit board)! Double check you are soldering them in correctly.
+
+  ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0006.jpg)
+
+8. Put a knob on the potentiometer (notice the "D-shaped" shaft) and solder in the potentiometer.
+9. Use the attached double-sided sticky tape and place it on the "antennae" on top of the circuit board like pictured.
+
+  ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0007.jpg)
+
+9. Place in the inductors, so they are held by the sticky tape as pictured.
+
+  ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0008.jpg)
+
+10. Pop-in the integrated circuit chip into the socket. It might be necessary to change the angle of its legs so they fit snuggly. You can realign them easily using pressure against the table.
+
+  ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0009.jpg)
