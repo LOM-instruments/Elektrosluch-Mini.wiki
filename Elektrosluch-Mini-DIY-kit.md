@@ -69,4 +69,4 @@ For the assembly of the Elektrosluch Mini DIY kit you will need:
 
 12. **Solder the battery connector in place as pictured.** You can use the provided holes to pull the wires through – this will act as a strain relief for the connection.
 
-  ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0009.jpg)
+  ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0010.jpg)
