@@ -76,3 +76,18 @@ For the assembly of the Elektrosluch Mini DIY kit you will need:
 14. **Check one more time if all the polarities (chip, capacitors, battery connector, battery) are correct.** Reversing the polarity might irreversibly damage the circuit. Attach the battery and turn on the device with the potentiometer (it has a built-in switch!).
 
 15. **Check whether the LED lights up.** Plug-in your headphones, turn the potentiometer almost all the way up and **listen whether you can hear buzzing and humming of the electricity** around you from both channels.
+
+16. **Now it is time to attach the battery holder to the bottom.** Make sure that the leads are cut as short as possible, so they won't protrude the double sided tape used to attach the holder. They might otherwise create a short circuit and cause malfunction. Use the tape to attach the holder as pictured.
+
+  ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0011.jpg)
+
+17. **Insert the battery into the holder.**
+
+  ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0012.jpg)
+
+18. Attach the front cover using the 8 screws and 4 distance holders.
+
+  ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0013.jpg)
+  ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0014.jpg)
+
+19. **Voilá!** Enjoy your new Elektrosluch!
