@@ -28,11 +28,13 @@ For the assembly of the Elektrosluch Mini DIY kit you will need:
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0000.jpg) 
 
-2. It is best to **start soldering with the parts with lowest height** and continue towards biggest ones. That is why our tutorial starts with resistors. Solder them all in their places, accordingly to marks on the circuit board.
+2. It is best to **start soldering with the parts with lowest height** and continue towards biggest ones. Also - after you place the component inside, it might be handy to bend its leads in a way that it doesn't fall out when you flip the board to solder it in.
+
+Our tutorial starts with resistors. Solder them all in their places, accordingly to marks on the circuit board.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0001.jpg)
 
-3. **Continue with the socket for the integrated circuit.** Note its orientation, marked by the little U cut-out. This cut-out should be pointed to the top. Using socket is a good practice when dealing with chips - it allows you to swap the chip for another one for altering the performance of the circuit, and protects the chip from damage during the soldering stage.
+3. **Continue with the socket for the integrated circuit.** Note its orientation, marked by the little U-shaped cutout. This cutout should be pointed to the top. Using socket is a good practice when dealing with chips - it allows you to swap the chip for another one for altering the performance of the circuit, and protects the chip from damage during the soldering stage.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0002.jpg)
 
@@ -48,7 +50,7 @@ For the assembly of the Elektrosluch Mini DIY kit you will need:
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0005.jpg)
 
-7. **Solder in the two electrolytic capacitors.** Beware of their polarity (- is marked on their body, + is marked on the circuit board)! Double check you are soldering them in correctly.
+7. **Solder in the two electrolytic capacitors.** Beware of their polarity (- is marked on their body, + is marked on the circuit board)! Double check you are soldering them in correctly, it won't be easy to desolder them.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0006.jpg)
 
@@ -57,7 +59,7 @@ For the assembly of the Elektrosluch Mini DIY kit you will need:
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0007.jpg)
 
-9. **Place in the inductors**, so they are held by the sticky tape as pictured.
+9. **Place the inductors**, so they are held by the sticky tape as pictured. Solder them in.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0008.jpg)
 
