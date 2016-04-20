@@ -7,9 +7,9 @@ Welcome to the Elektrosluch Mini DIY kit wiki!
 2. [Step-by-step building guide](#building-guide)
 
 **Important notice:**
-This kit requires the skill of soldering. We are providing it “as is”. We are confident it will work, when properly constructed according to the published design. We will not be able to help you with bad soldering jobs or other errors based on insufficient standard of workmanship of the assembler.
+This kit requires skill and experience with soldering. We are providing it “as is”. We are confident it will work, when properly constructed according to the published design. We will not be able to help you with bad soldering jobs or other errors based on insufficient standard of workmanship of the assembler.
 
-Please do not attempt the construction of the project if you do not fully understand it, or if you do not feel completely confident that you can build the project without further assistance.
+Please do not attempt to construct the project if you do not fully understand it, or if you do not feel completely confident that you can build the project without further assistance.
 
 If you never soldered before, we highly recommend watching these videos before you start with the kit.
 [youtu.be/J5Sb21qbpEQ](youtu.be/J5Sb21qbpEQ) & [youtu.be/fYz5nIHH0iY](youtu.be/fYz5nIHH0iY)
@@ -17,8 +17,8 @@ If you never soldered before, we highly recommend watching these videos before y
 ***
 
 ### Required tools
-For the assembly of the Elektrosluch Mini DIY kit you will need:
-* soldering iron (at least 20 W or better)
+For assembly of the Elektrosluch Mini DIY kit you will need:
+* a soldering iron (at least 20 W or better)
 * solder (ideally 60/40, 0.75mm)
 * side cutters
 * screwdriver
@@ -28,21 +28,21 @@ For the assembly of the Elektrosluch Mini DIY kit you will need:
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0000.jpg) 
 
-2. It is best to **start soldering with the parts with lowest height** and continue towards biggest ones. Also - after you place the component inside, it might be handy to bend its leads in a way that it doesn't fall out when you flip the board to solder it in.
+2. It is best to **start soldering the shortest components first** and then move on to the larger ones. After you place the component legs through the holes, it may be handy to bend them in such a way that it wont fall out when the board is flipped over to for soldering.
 
-  Our tutorial starts with resistors. Solder them all in their places, accordingly to marks on the circuit board.
+  Our tutorial starts with resistors. Solder them all in their uniqe locations, according to the marks on the circuit board.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0001.jpg)
 
-3. **Continue with the socket for the integrated circuit.** Note its orientation, marked by the little U-shaped cutout. This cutout should be pointed to the top. Using socket is a good practice when dealing with chips - it allows you to swap the chip for another one for altering the performance of the circuit, and protects the chip from damage during the soldering stage.
+3. **Continue with the socket for the integrated circuit.** Note its orientation, marked by the little U-shaped cutout. This cutout should be pointed to the top. Using a socket is good practice when dealing with chips - it allows you to swap the chip for another one for altering the performance of the circuit, and protects the chip from damage during the soldering stage.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0002.jpg)
 
-4. Next in the line is a **jack connector**.
+4. The Next in line is a **jack connector**.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0003.jpg)
 
-5. And yellow, **ceramic capacitors** with marking 470 (47 pF). These will help to protect the circuit from very high frequencies beyond audible range and oscillations.
+5. Then yellow, **ceramic capacitors** with the marking 470 (47 pF). These will help to protect the circuit from very high frequencies beyond the audible range and oscillations.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0004.jpg)
 
@@ -50,12 +50,12 @@ For the assembly of the Elektrosluch Mini DIY kit you will need:
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0005.jpg)
 
-7. **Solder in the two electrolytic capacitors.** Beware of their polarity (- is marked on their body, + is marked on the circuit board)! Double check you are soldering them in correctly, it won't be easy to desolder them.
+7. **Solder in the two electrolytic capacitors.** Beware of their polarity, minus (-) is marked on the body and plus (+) is marked on the circuit board)! Double check you are soldering them in correctly, it is'nt easy to desolder them.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0006.jpg)
 
 8. **Put a knob on the potentiometer (notice the "D-shaped" shaft) and solder it in.**
-9. **Use the attached double-sided sticky tape and place it on the "antennae" on top of the circuit board like pictured.**
+9. **Use the attached double-sided sticky tape to place it on the "antennae" on top of the circuit board as pictured.**
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0007.jpg)
 
@@ -63,11 +63,11 @@ For the assembly of the Elektrosluch Mini DIY kit you will need:
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0008.jpg)
 
-10. **Pop-in the integrated circuit chip into the socket.** Make sure you're placing it with the U shaped cutout towards to the antennae, like pictured. It might be necessary to change the angle of its legs so they fit snuggly. You can realign them easily using pressure against the table.
+10. **Pop-in the integrated circuit chip into the socket.** Make sure you're placing it with the U shaped cutout towards to the antennae, as pictured. It might be necessary to change the angle of its legs so they fit snuggly. You can realign them easily using pressure against the table.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0009.jpg)
 
-11. **Solder in the LED.** Use the provided heat-shrink tubing to cover the LED legs. **The longer leg goes to the right hole.**
+11. **Solder in the LED.** Use the provided heat-shrink tubing to cover the LED legs. **The longer leg goes into to the right side hole.**
 
 12. **Solder the battery connector in place as pictured.** You can use the provided holes to pull the wires through – this will act as a strain relief for the connection.
 
@@ -77,9 +77,9 @@ For the assembly of the Elektrosluch Mini DIY kit you will need:
 
 14. **Check one more time if all the polarities (chip, capacitors, battery connector, battery) are correct.** Reversing the polarity might irreversibly damage the circuit. Attach the battery and turn on the device with the potentiometer (it has a built-in switch!).
 
-15. **Check whether the LED lights up.** Plug-in your headphones, turn the potentiometer almost all the way up and **listen whether you can hear buzzing and humming of the electricity** around you from both channels.
+15. **Check whether the LED lights up.** Plug-in your headphones, turn the potentiometer almost all the way up and **listen if you can hear the buzzing and humming of the electricity** around you from both channels.
 
-16. **Now it is time to attach the battery holder to the bottom.** Make sure that the leads are cut as short as possible, so they won't protrude the double sided tape used to attach the holder. They might otherwise create a short circuit and cause malfunction. Use the tape to attach the holder as pictured.
+16. **Now it is time to attach the battery holder to the bottom.** Make sure that the leads are cut as short as possible, so they won't protrude into the double sided tape used to attach the holder. They might otherwise create a short circuit and cause malfunction. Use the tape to attach the holder as pictured.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0011.jpg)
 
