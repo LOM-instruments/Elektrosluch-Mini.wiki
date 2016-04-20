@@ -7,7 +7,7 @@ Welcome to the Elektrosluch Mini DIY kit wiki!
 2. [Step-by-step building guide](#building-guide)
 
 **Important notice:**
-This kit requires skill and experience with soldering. We are providing it “as is”. We are confident it will work, when properly constructed according to the published design. We will not be able to help you with bad soldering jobs or other errors based on insufficient standard of workmanship of the assembler.
+This kit requires skill and experience with soldering. We are providing it “as is”. We are confident it will work, when properly constructed according to the published design. We will not be able to help you with bad soldering jobs or other errors based on an insufficient standard of assembler workmanship.
 
 Please do not attempt to construct the project if you do not fully understand it, or if you do not feel completely confident that you can build the project without further assistance.
 
@@ -24,17 +24,19 @@ For assembly of the Elektrosluch Mini DIY kit you will need:
 * screwdriver
 
 ### Building guide
-1. **Examine the printed circuit board.** You can see that it is covered with markings, indicating the correct placement of the components. During this tutorial, you will be mostly placing components (from the top side!) in the correct places and soldering them from the bottom of the circuit board. After each soldering stage, you can cut off the leads of the components with side cutters, so they're not in the way.
+1. **Examine the printed circuit board.** You can see that it is covered with markings, indicating the correct placement of the components. During this tutorial, you will be mostly placing components (from the top side!) in the correct places and soldering them from the underside of the circuit board. After each soldering stage, you can cut off the leads of the components with side cutters, so they're not in the way.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0000.jpg) 
 
-2. It is best to **start soldering the shortest components first** and then move on to the larger ones. After you place the component legs through the holes, it may be handy to bend them in such a way that it wont fall out when the board is flipped over to for soldering.
+2. It is best to **start soldering the shortest components first** and then move on to the larger ones. After you place the component legs through the holes, it may be handy to bend them in such a way that it wont fall out when the board is flipped over for soldering.
 
-  Our tutorial starts with resistors. Solder them all in their uniqe locations, according to the marks on the circuit board.
+  Our tutorial starts with resistors. Solder them all in their unique locations, according to the marks on the circuit board.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0001.jpg)
 
 3. **Continue with the socket for the integrated circuit.** Note its orientation, marked by the little U-shaped cutout. This cutout should be pointed to the top. Using a socket is good practice when dealing with chips - it allows you to swap the chip for another one for altering the performance of the circuit, and protects the chip from damage during the soldering stage.
+******************
+Solder one pin first then check if the socket is placed snugly to the circuit board. If not heat the solder back up and realign, it would be much hard to do so after soldering all of the pins. 
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0002.jpg)
 
