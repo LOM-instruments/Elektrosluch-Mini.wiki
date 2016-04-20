@@ -70,9 +70,9 @@ Solder one pin first then check if the socket is placed snugly to the circuit bo
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0009.jpg)
 
-11. **Solder in the LED.** Use the provided heat-shrink tubing to cover the LED legs. **The longer leg goes into to the right side hole.**
+11. **Solder in the LED.** Use the provided heat-shrink tubing to cover the LED legs. **The longer leg goes into to the right side hole.** Once placed, bend the LED as you see fit.
 
-12. **Solder the battery connector in place as pictured.** You can use the provided holes to pull the wires through – this will act as a strain relief for the connection.
+12. **Solder the battery connector in place as pictured.** You can use the provided holes to pull the wires through – this will act as a strain relief for the connection. The red lead goes to the plus and black to the minus.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0010.jpg)
 
@@ -90,7 +90,7 @@ Solder one pin first then check if the socket is placed snugly to the circuit bo
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0012.jpg)
 
-18. Attach the front cover using the 8 screws and 4 distance holders.
+18. Attach the front cover using the 8 screws and 4 stand-offs.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0013.jpg)
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0014.jpg)
