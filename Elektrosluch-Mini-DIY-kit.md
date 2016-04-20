@@ -35,37 +35,38 @@ For assembly of the Elektrosluch Mini DIY kit you will need:
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0001.jpg)
 
 3. **Continue with the socket for the integrated circuit.** Note its orientation, marked by the little U-shaped cutout. This cutout should be pointed to the top. Using a socket is good practice when dealing with chips - it allows you to swap the chip for another one for altering the performance of the circuit, and protects the chip from damage during the soldering stage.
-******************
+
 Solder one pin first then check if the socket is placed snugly to the circuit board. If not heat the solder back up and realign, it would be much hard to do so after soldering all of the pins. 
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0002.jpg)
 
-4. The Next in line is a **jack connector**.
+4. The Next in line is the **jack connector**.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0003.jpg)
 
-5. Then yellow, **ceramic capacitors** with the marking 470 (47 pF). These will help to protect the circuit from very high frequencies beyond the audible range and oscillations.
+5. Then the yellow **ceramic capacitors** marked as 470 (47 pF). These will help to protect the circuit from very high frequencies beyond the audible range and oscillations. These are not polarity sensitive.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0004.jpg)
 
-6. **Now you can solder in the 4 pink polypropylene capacitors.** These will limit the low frequency pick-up. If you decided that you would like to have bit more bass, you can replace these with higher values (for example 10 μF instead of 2.2 μF).
+6. **Now you can solder in the 4 pink polypropylene capacitors.** These will limit low frequency pick-up. These capacitors are also not polarized. Also if you decide that you would like to have bit more bass, you can replace these with higher values (for example 10 μF instead of 2.2 μF). 
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0005.jpg)
 
-7. **Solder in the two electrolytic capacitors.** Beware of their polarity, minus (-) is marked on the body and plus (+) is marked on the circuit board)! Double check you are soldering them in correctly, it is'nt easy to desolder them.
+7. **Solder in the two electrolytic capacitors.** Beware of their polarity, minus (-) is marked on the body and plus (+) is marked on the circuit board! Double check you are soldering them in correctly, it isn't easy to desolder them.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0006.jpg)
 
-8. **Put a knob on the potentiometer (notice the "D-shaped" shaft) and solder it in.**
-9. **Use the attached double-sided sticky tape to place it on the "antennae" on top of the circuit board as pictured.**
+8. **Put the knob on the potentiometer (notice the "D-shaped" shaft). Then push it gently onto the board until it snaps into place and solder it in.**
+
+9. **Next place the double sided sticky pads on the "antennae" at the top of the circuit board as pictured.**
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0007.jpg)
 
-9. **Place the inductors**, so they are held by the sticky tape as pictured. Solder them in.
+9. **Place the inductors**, so they are held by the sticky pads. Solder them in.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0008.jpg)
 
-10. **Pop-in the integrated circuit chip into the socket.** Make sure you're placing it with the U shaped cutout towards to the antennae, as pictured. It might be necessary to change the angle of its legs so they fit snuggly. You can realign them easily using pressure against the table.
+10. **Pop-in the integrated circuit chip into the socket.** Make sure you're placing it with the U shaped cutout towards to the antennae, as pictured. It might be necessary to change the angle of its legs so they fit snuggly. You can realign them easily by pressing them against a table.
 
   ![](https://raw.githubusercontent.com/LOM-instruments/Elektrosluch-Mini/master/photo/tutorial/postup_0009.jpg)
 
